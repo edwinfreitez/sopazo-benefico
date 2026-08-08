@@ -3,9 +3,9 @@ import pandas as pd
 from streamlit_gsheets import GSheetsConnection
 
 # Configuración de página
-st.set_page_config(page_title="Control de Pedidos - Sopazo Benéfico", layout="wide", page_icon="🍲")
+st.set_page_config(page_title="Control de Pedidos - Sopazo Tía Migdalia", layout="wide", page_icon="🍲")
 
-st.title("🍲 Control de Pedidos - Sopazo Benéfico")
+st.title("🍲 Control de Pedidos - Sopazo Tía Migdalia")
 
 # --- CONEXIÓN A DATOS ---
 conn = st.connection("gsheets", type=GSheetsConnection)
